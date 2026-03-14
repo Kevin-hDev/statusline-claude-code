@@ -1,0 +1,20 @@
+{
+  "thresholds": {
+    "context_warning": 70,
+    "context_critical": 90,
+    "limit_warning": 70,
+    "limit_critical": 90
+  },
+  "cache_max_age": 20,
+  "progress_bar": {
+    "width": 10,
+    "filled": "█",
+    "empty": "░"
+  },
+  "show": {
+    "pacing_delta": true,
+    "progress_bar": true,
+    "session_duration": true,
+    "burn_rate": true
+  }
+}
